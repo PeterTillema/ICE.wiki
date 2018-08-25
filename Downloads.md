@@ -8,7 +8,7 @@ Downloading and installing ICE on your calculator is very simple, and requires a
 
 4. If you are using CEmu, drag and drop `ICE.8xp` to the right half of the screen (labeled "RAM"), then drag and drop `ICEHOOKS.8xv` to the left half of the screen (labeled "Archive").
 
-5. Run ICE at least once so it can setup itself and installing the necessary hooks. If you are **not** using OS 5.3 or newer, you must use the `Asm(` token found in the catalog (`[2nd]`, `[0]`), before the program name to run an assembly program like ICE. It should look like this:
+5. Run ICE at least once so it can setup itself and install the necessary hooks. If you are **not** using OS 5.3 or newer, you must use the `Asm(` token found in the catalog (`[2nd]`, `[0]`), before the program name to run an assembly program like ICE. It should look like this:
 
       ![Run ICE](https://i.imgur.com/9HiNIWu.png)
 
