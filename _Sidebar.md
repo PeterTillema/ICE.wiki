@@ -5,7 +5,7 @@
    * [Questions](https://github.com/PeterTillema/ICE/wiki/Questions)
    * [Report a bug](https://github.com/PeterTillema/ICE/wiki/Report-a-bug)
 * **Building your first program**
-   * Start
+   * [Start](https://github.com/PeterTillema/ICE/wiki/Start)
    * ICE homescreen
    * Icon + description
    * [TRACE] menu
