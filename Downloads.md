@@ -1,4 +1,4 @@
-Putting ICE on your calculator is very simple, and requires a few steps:
+Downloading and installing ICE on your calculator is very simple, and requires a few steps:
 
 1. Download the file from the [Cemetech Archives](http://cemete.ch/DL1481).
 
