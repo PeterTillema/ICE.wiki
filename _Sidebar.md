@@ -27,10 +27,13 @@
 * **Standard system commands**
    * getKey, getKey(X)
    * rand, randInt(
+   * Ans
    * Asm(
    * AsmComp(
    * Pause
    * prgm
    * Return, ReturnIf
    * Goto, Lbl, Call
+   * SetBrightness(
+   * startTmr, checkTmr(
    * _i_
