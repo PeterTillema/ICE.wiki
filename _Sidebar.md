@@ -1,4 +1,4 @@
-* [Getting Started](https://github.com/PeterTillema/ICE)
+* [Getting Started](https://github.com/PeterTillema/ICE/wiki)
 * **Introduction**
    * What is ICE?
    * Downloads
@@ -14,3 +14,23 @@
    * 3-byte numbers
    * Not implied multiplication
    * Order of operations
+   * Modifiers
+   * Mathematical functions
+   * Binary numbers
+   * Bitwise operations
+* **Variables**
+   * Multi-letter variables
+   * Chained store
+   * Lists
+   * Strings
+   * Degree modifier
+* **Standard system commands**
+   * getKey, getKey(X)
+   * rand, randInt(
+   * Asm(
+   * AsmComp(
+   * Pause
+   * prgm
+   * Return, ReturnIf
+   * Goto, Lbl, Call
+   * _i_
