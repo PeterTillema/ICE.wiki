@@ -1,7 +1,7 @@
 * [Getting Started](https://github.com/PeterTillema/ICE/wiki)
 * **Introduction**
    * [What is ICE?](https://github.com/PeterTillema/ICE/wiki/What-is-ICE%3F)
-   * Downloads
+   * [Downloads](https://github.com/PeterTillema/ICE/wiki/Downloads)
    * Questions
    * Report a bug
 * **Building your first program**
