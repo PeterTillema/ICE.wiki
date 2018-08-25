@@ -2,6 +2,7 @@
 * **Introduction**
    * What is ICE?
    * Downloads
+   * Questions
    * Report a bug
 * **Building your first program**
    * Start
@@ -37,3 +38,27 @@
    * SetBrightness(
    * startTmr, checkTmr(
    * _i_
+* **Program flow control**
+   * If, Else
+   * Repeat
+   * While
+   * For(
+* **Pointers**
+* **Graphics**
+   * Setup
+   * Color palette
+   * Clipping
+   * Blitting
+* **Sprites**
+   * Creating sprites
+   * Loading sprites
+   * Displaying sprites
+* **Tilemaps**
+   * Creating tilesets
+   * Creating tilemaps
+   * Loading tilemaps
+   * Displaying tilemaps
+   * Changing tilemaps
+* **Useful routines**
+   * Double buffering
+   * Listing programs
