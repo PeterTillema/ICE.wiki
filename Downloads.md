@@ -1,6 +1,6 @@
 Downloading and installing ICE on your calculator is very simple, and requires a few steps:
 
-1. Download the file from the [Cemetech Archives](http://cemete.ch/DL1481).
+1. Download the latest stable ICE from the [Cemetech Archives](http://cemete.ch/DL1481).
 
 2. Extract the `.zip` file you just downloaded using a program such as Bandizip, winRAR, 7zip or something similar.
 
