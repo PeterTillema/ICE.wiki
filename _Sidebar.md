@@ -3,7 +3,7 @@
    * [What is ICE?](https://github.com/PeterTillema/ICE/wiki/What-is-ICE%3F)
    * [Downloads](https://github.com/PeterTillema/ICE/wiki/Downloads)
    * [Questions](https://github.com/PeterTillema/ICE/wiki/Questions)
-   * Report a bug
+   * [Report a bug](https://github.com/PeterTillema/ICE/wiki/Report-a-bug)
 * **Building your first program**
    * Start
    * ICE homescreen
