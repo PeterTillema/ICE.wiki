@@ -12,4 +12,4 @@ Downloading and installing ICE on your calculator is very simple, and requires a
 
       ![Run ICE](https://i.imgur.com/9HiNIWu.png)
 
-If you **are** using OS 5.3 or newer, you can omit the `Asm(` token and run it like any other program.
+      If you **are** using OS 5.3 or newer, you can omit the `Asm(` token and run it like any other program.
