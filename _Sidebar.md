@@ -7,7 +7,7 @@
    * [Start](Start)
    * ICE homescreen
    * [Icon & description](Icon-and-description)
-   * [TRACE] menu
+   * [[TRACE] menu](TRACE-menu)
    * [GRAPH] screen
 * **Math and numbers**
    * Positive integers
