@@ -37,7 +37,7 @@
    * Goto, Lbl, Call
    * SetBrightness(
    * startTmr, checkTmr(
-   * _i_
+   * _&#8203;&#8203;i_
 * **Program flow control**
    * If, Else
    * Repeat
