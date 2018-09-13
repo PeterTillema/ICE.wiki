@@ -1,6 +1,6 @@
 * [Getting Started](https://github.com/PeterTillema/ICE/wiki)
 * **Introduction**
-   * [ICE-introduction](https://github.com/PeterTillema/ICE/wiki/ICE-introduction)
+   * [ICE-introduction](ICE-introduction)
    * [Downloads](https://github.com/PeterTillema/ICE/wiki/Downloads)
    * [Questions](https://github.com/PeterTillema/ICE/wiki/Questions)
    * [Report a bug](https://github.com/PeterTillema/ICE/wiki/Report-a-bug)
