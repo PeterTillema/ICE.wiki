@@ -1,11 +1,11 @@
-* [Getting Started](https://github.com/PeterTillema/ICE/wiki)
+* [Getting Started](/wiki)
 * **Introduction**
    * [ICE-introduction](ICE-introduction)
-   * [Downloads](https://github.com/PeterTillema/ICE/wiki/Downloads)
-   * [Questions](https://github.com/PeterTillema/ICE/wiki/Questions)
-   * [Report a bug](https://github.com/PeterTillema/ICE/wiki/Report-a-bug)
+   * [Downloads](Downloads)
+   * [Questions](Questions)
+   * [Report a bug](Report-a-bug)
 * **Building your first program**
-   * [Start](https://github.com/PeterTillema/ICE/wiki/Start)
+   * [Start](Start)
    * ICE homescreen
    * Icon + description
    * [TRACE] menu
