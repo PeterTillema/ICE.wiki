@@ -6,7 +6,7 @@
 * **Building your first program**
    * [Start](Start)
    * ICE homescreen
-   * [Icon & description](Icon-&-description)
+   * [Icon & description](Icon-and-description)
    * [TRACE] menu
    * [GRAPH] screen
 * **Math and numbers**
