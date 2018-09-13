@@ -1,7 +1,7 @@
 * [Getting Started](../wiki)
 * **Introduction**
    * [ICE-introduction](ICE-introduction)
-   * [Downloads](Downloads)
+   * [Downloading](Downloading)
    * [Questions](Questions)
    * [Report a bug](Report-a-bug)
 * **Building your first program**

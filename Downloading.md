@@ -1,3 +1,5 @@
+## Downloading
+
 Downloading and installing ICE on your calculator is very simple, and requires a few steps:
 
 1. Download the latest stable ICE from the [Cemetech Archives](http://cemete.ch/DL1481).
@@ -10,6 +12,6 @@ Downloading and installing ICE on your calculator is very simple, and requires a
 
 5. Run ICE at least once so it can setup itself and install the necessary hooks. If you are **not** using OS 5.3 or newer, you must use the `Asm(` token found in the catalog (`[2nd]`, `[0]`), before the program name to run an assembly program like ICE. It should look like this:
 
-      ![Run ICE](https://i.imgur.com/9HiNIWu.png)
+      ![Run ICE](RunICE.png)
 
       If you **are** using OS 5.3 or newer, you can omit the `Asm(` token and run it like any other program.

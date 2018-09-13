@@ -1,1 +1,3 @@
+## Questions
+
 Of course it can happen that you still have questions after reading this wiki, or something just doesn't work, and you don't know why. No problem! There is a whole [Cemetech subforum](https://www.cemetech.net/forum/viewforum.php?f=90) dedicated to ICE where you can ask any question you want. Be sure to take a look at this place before you ask a question, because someone else might have the same question, which is already answered.
