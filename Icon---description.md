@@ -2,4 +2,4 @@ If you have used [Cesium](https://www.cemetech.net/programs/index.php?mode=file&
 
 If you want to add a description too, add a new line after the icon line, that also starts with the imaginary _i_, and then the description, without quotes.
 
-![Description1](Description1.png) ![Description2](Description2.png) ![Description3](Description3.png)
+![Description1](description1.png) ![Description2](description2.png) ![Description3](description3.png)
