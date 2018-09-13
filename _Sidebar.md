@@ -1,4 +1,4 @@
-* [Getting Started](wiki)
+* [Getting Started](../wiki)
 * **Introduction**
    * [ICE-introduction](ICE-introduction)
    * [Downloads](Downloads)
