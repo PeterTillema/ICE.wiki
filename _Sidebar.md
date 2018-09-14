@@ -1,8 +1,13 @@
-* **Introduction**
+<details>
+<summary>
+Introduction
+</summary>
+
    * [ICE-introduction](ICE-introduction)
    * [Downloading](Downloading)
    * [Questions](Questions)
    * [Report a bug](Report-a-bug)
+</details>
 * **Building your first program**
    * [Start](Start)
    * ICE homescreen
