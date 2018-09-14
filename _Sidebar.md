@@ -8,12 +8,19 @@ Introduction
    * [Questions](Questions)
    * [Report a bug](Report-a-bug)
 </details>
-* **Building your first program**
+
+<details>
+<summary>
+Building your first program
+</summary>
+
    * [Start](Start)
    * ICE homescreen
    * [Icon & description](Icon-and-description)
    * [[TRACE] menu](TRACE-menu)
    * [GRAPH] screen
+</details>
+
 * **Math and numbers**
    * Positive integers
    * 3-byte numbers
