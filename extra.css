@@ -1,0 +1,19 @@
+h1 {
+    font-size: 20px;
+    padding: 8px 10px;
+    background:#FFDEAD;
+    border-bottom: 2px solid #FF9900;
+    border-radius: 3px 3px 0 0;
+    text-shadow: 1px 1px 0 #FFF0D9;
+    color:#A06101;
+}
+
+h2 {
+    font-size:18px;
+    padding: 8px 10px;
+    background: #D8E4B5;
+    border-bottom: 2px solid #92B23B;
+    text-shadow: 1px 1px 0 #EFF7D7;
+    border-radius: 3px 3px 0 0;
+    color: #637D1B;
+}

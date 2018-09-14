@@ -1,26 +1,14 @@
-<details>
-<summary>
-Introduction
-</summary>
-
+* **Introduction**
    * [ICE-introduction](ICE-introduction)
    * [Downloading](Downloading)
    * [Questions](Questions)
    * [Report a bug](Report-a-bug)
-</details>
-
-<details>
-<summary>
-Building your first program
-</summary>
-
+* **Building your first program**
    * [Start](Start)
    * ICE homescreen
    * [Icon & description](Icon-and-description)
    * [[TRACE] menu](TRACE-menu)
    * [GRAPH] screen
-</details>
-
 * **Math and numbers**
    * Positive integers
    * 3-byte numbers
@@ -48,7 +36,7 @@ Building your first program
    * Goto, Lbl, Call
    * SetBrightness(
    * startTmr, checkTmr(
-   * _&#8203;&#8203;i_
+   * i
 * **Program flow control**
    * If, Else
    * Repeat
