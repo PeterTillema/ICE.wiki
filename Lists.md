@@ -19,3 +19,11 @@ This has one small detail you'll need to understand. The second argument in the 
 * `*{L1+X}`
 
 The first three work exactly the same way and are just different ways of typing it out, they access the Xth byte, the Xth+1 byte, and the Xth+2 byte, and return them as a single number. This means that if your list has 3-byte entries in it and you want to access one of those 3-byte entries, you want to use a multiple of 3 in your command. So let's say you previously used the example command, `CopyData(L1,3,1,2,3,4,5)`, accessing your list after this would look like:
+
+| TI-BASIC syntax | ICE syntax 1 | ICE syntax 2 | Result            |
+|-----------------|--------------|--------------|-------------------|
+| `L1(0)`         | `{L1+0}`     | `***{L1+0}`  | **All** return 1. |
+| `L1(3)`         | `{L1+3}`     | `***{L1+3}`  | **All** return 2. |
+| `L1(6)`         | `{L1+6}`     | `***{L1+6}`  | **All** return 3. |
+| `L1(9)`         | `{L1+9}`     | `***{L1+9}`  | **All** return 4. |
+| `L1(12)`        | `{L1+12}`    | `***{L1+12}` | **All** return 5. |
