@@ -15,3 +15,5 @@ up to 10 characters, as long as the entire name is made out of CAPITAL letters. 
 `2 * FROG → LION`
 
 You may still use single characters as variables if you wish. By default, all variables are stored with 3-bytes.
+
+**Note: you can use up to 85 variables!**
