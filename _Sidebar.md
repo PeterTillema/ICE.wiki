@@ -22,7 +22,7 @@
    * [Multi-letter variables](Multi-letter-variables)
    * [Chained store](Chained-store)
    * [Lists](Lists)
-   * Strings
+   * [Strings](Strings)
    * Degree modifier
 * **Standard system commands**
    * getKey, getKey(X)
