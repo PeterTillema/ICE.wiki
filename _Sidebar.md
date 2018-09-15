@@ -1,5 +1,5 @@
 * **Introduction**
-   * [ICE-introduction](ICE-introduction)
+   * [ICE introduction](ICE-introduction)
    * [Downloading](Downloading)
    * [Questions](Questions)
    * [Report a bug](Report-a-bug)
