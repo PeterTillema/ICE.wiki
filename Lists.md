@@ -1,4 +1,4 @@
-Lists in ICE a very different to lists in TI-BASIC, mainly because of ICE's pointers. You can no longer store data directly into lists using `{1,2,3,4,5} → L1` and instead have to use the `Copy()` and/or `CopyData()` commands to load data into lists. `CopyData()` allows you to copy data from one place to another (hence the name), and when used with lists can be used to emulate TI-BASIC list syntax. The syntax for `CopyData()` is: 
+Lists in ICE a very different to lists in TI-BASIC, mainly because of ICE's pointers. You can no longer store data directly into lists using `{1,2,3,4,5} → L1` and instead have to use the `Copy(` and/or `CopyData(` commands to load data into lists. `CopyData(` allows you to copy data from one place to another (hence the name), and when used with lists can be used to emulate TI-BASIC list syntax. The syntax for `CopyData(` is: 
 
 ```
 CopyData(DESTINATION,SIZE,DATA1,DATA2...) 
