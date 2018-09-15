@@ -17,7 +17,7 @@
    * [Modifiers](Modifiers)
    * [Mathematical functions](Mathematical-functions)
    * [Binary numbers](Binary-numbers)
-   * Bitwise operations
+   * [Bitwise operations](Bitwise-operations)
 * **Variables**
    * Multi-letter variables
    * Chained store
