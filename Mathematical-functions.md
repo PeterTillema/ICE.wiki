@@ -26,8 +26,8 @@ ICE supports a few of the math functions you can find in TI-OS (though a few hav
 | `max(5,2)` | 5 | 5 is _greater_ than 2. |
 | `max(123,120)` | 123 | 123 is _greater_ than 120. |
 | `max(10,10)` | 10 | 10 is _equal_ to 10. |
-| `mean(22,20)` | 21 | `(22+20)/2 = 21` |
-| `mean(64,20)` | 42 | `(64+20)/2 = 42` |
+| `mean(22,20)` | 21 | `(22+20)/2 = 21`. |
+| `mean(64,20)` | 42 | `(64+20)/2 = 42`. |
 | `mean(5,8)` | 6 | `(5+8)/2 = 6.5`, truncated = 6. |
 | `sqrt(25)` | 5 | `√25 = 5`. |
 | `sqrt(120)` | 10 | `√120 ≈ 10.954`, truncated = 10. |
