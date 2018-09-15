@@ -43,6 +43,7 @@
    * While
    * For(
 * **Pointers**
+   * Pointers
 * **Graphics**
    * Setup
    * Color palette
