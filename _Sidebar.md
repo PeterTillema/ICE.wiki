@@ -8,7 +8,7 @@
    * [ICE homescreen](ICE-homescreen)
    * [Icon & description](Icon-and-description)
    * [[TRACE] menu](TRACE-menu)
-   * [GRAPH] screen
+   * [[GRAPH] screen](GRAPH-screen)
 * **Math and numbers**
    * Positive integers
    * 3-byte numbers
