@@ -14,7 +14,7 @@
    * [3-byte numbers](3-byte-numbers)
    * [Not implied multiplication](Not-implied-multiplication)
    * [Order of operations](Order-of-operations)
-   * Modifiers
+   * [Modifiers](Modifiers)
    * Mathematical functions
    * Binary numbers
    * Bitwise operations
