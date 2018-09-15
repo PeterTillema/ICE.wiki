@@ -1,4 +1,4 @@
-The default palette of ICE (and the C libraries as well) is the xLIBC(E) palette, which looks like this:
+The default palette of ICE (and the C libraries as well) is the xLIBC palette, which looks like this:
 
 ![xLIBC palette](rgbhlpalette.png)
 
