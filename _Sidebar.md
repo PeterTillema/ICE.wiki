@@ -25,7 +25,7 @@
    * [Strings](Strings)
    * [Degree modifier](Degree-modifier)
 * **Standard system commands**
-   * [getKey, getKey(X)](getKey-and-getKey(X))
+   * [getKey](getKey-and-getKey(X))
    * rand, randInt(
    * Ans
    * Asm(
