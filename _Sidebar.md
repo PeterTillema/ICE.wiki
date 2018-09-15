@@ -19,7 +19,7 @@
    * [Binary numbers](Binary-numbers)
    * [Bitwise operations](Bitwise-operations)
 * **Variables**
-   * Multi-letter variables
+   * [Multi-letter variables](Multi-letter-variables)
    * Chained store
    * Lists
    * Strings
