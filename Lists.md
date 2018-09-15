@@ -27,3 +27,23 @@ The first three work exactly the same way and are just different ways of typing 
 | `L1(6)`         | `{L1+6}`     | `***{L1+6}`  | **All** return 3. |
 | `L1(9)`         | `{L1+9}`     | `***{L1+9}`  | **All** return 4. |
 | `L1(12)`        | `{L1+12}`    | `***{L1+12}` | **All** return 5. |
+
+Notice how the numbers you are putting inside the parentheses are multiples of 3, starting at 0. This is because the `L1(X)` method of accessing a list returns 3-byte numbers. If you were to use `CopyData(L1,2,1,2,3,4,5)` instead of the previous command, you would then store that data into list 1 as 2-byte entries, and then have to use:
+
+| ICE syntax | Result     |
+|------------|------------|
+| `**{L1+0}` | Returns 1. |
+| `**{L1+2}` | Returns 2. |
+| `**{L1+4}` | Returns 3. |
+| `**{L1+6}` | Returns 4. |
+| `**{L1+8}` | Returns 5. |
+
+Now notice that to access 2-byte data from a list, you need to use curly brackets with two asterisks before them, and multiples of 2, starting at 0. Lastly, if you were to use `CopyData(L1,1,1,2,3,4,5)` instead of the previous command, you would then store that data into list 1 as 1-byte entries, and then have to use:
+
+| ICE syntax | Result     |
+|------------|------------|
+| `*{L1+0}`  | Returns 1. |
+| `*{L1+1}`  | Returns 2. |
+| `*{L1+2}`  | Returns 3. |
+| `*{L1+3}`  | Returns 4. |
+| `*{L1+4}`  | Returns 5. |
