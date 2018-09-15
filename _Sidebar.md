@@ -16,7 +16,7 @@
    * [Order of operations](Order-of-operations)
    * [Modifiers](Modifiers)
    * [Mathematical functions](Mathematical-functions)
-   * Binary numbers
+   * [Binary numbers](Binary-numbers)
    * Bitwise operations
 * **Variables**
    * Multi-letter variables
