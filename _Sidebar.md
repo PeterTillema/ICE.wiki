@@ -12,7 +12,7 @@
 * **Math and numbers**
    * [Positive integers](Positive-integers)
    * [3-byte numbers](3-byte-numbers)
-   * Not implied multiplication
+   * [Not implied multiplication](Not-implied-multiplication)
    * Order of operations
    * Modifiers
    * Mathematical functions
