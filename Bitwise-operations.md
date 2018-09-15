@@ -13,3 +13,7 @@ In the terminology we just gave you: bitwise OR is used to set bit(s), bitwise A
 They look like this in the catalog:
 
 ![Bitwise catalog tokens](bitwise.png)
+
+If you're already familiar with binary or you read the previous subsection, you know that each bit in binary data is a power of two. The right-most bit is `2^0` (1), the bit left of that `2^1` (2), left once more is `2^2` (4), etc. This is important to know for bitwise operators, because you need to know what the values you are using look like in binary. Say for example that you wanted to flip bit 4 of the three byte value, 4233, which looks like this: `000000000001000010001001`. Because we want to flip bit 4 of 4233, we must use the bitwise XOR operator with two to the power of 4, which looks like this: `4233 □ 16 → A`. 
+
+We used 16 after the bitwise XOR because `2^4` = 16. The result of the A in the example is 4249, which looks like this: `000000000001000010011001`. It may not be very apparent right now, but bitwise operators are more useful when you’re dealing with memory and pointers.
