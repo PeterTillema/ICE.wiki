@@ -9,10 +9,10 @@ ICE only supports positive integers. This means no negative numbers, no decimals
 
 If you try to compile a program that includes a decimal point or a fraction, you will get a `This token/function is not implemented (yet)` error. Due to ICE only having positive integers, the negative sign works differently than it does normally. It works by taking 16777216 (`2^24`) and subtracting the number after the negative sign.
 
-| Expression   | Returns  | Explanation                     |
-|--------------|----------|---------------------------------|
-| -85          | 16777131 | `16777216 − 85 = 16777131`      |
-| −9000000     | 7777216  | `16777216 − 9000000 = 7777216`  |
-| `−(2 ∗ 8)`   | 16777200 | `16777216 − (2 ∗ 8) = 16777200` |
+| Expression   | Returns  | Explanation                  |
+|--------------|----------|------------------------------|
+| -85          | 16777131 | `16777216−85 = 16777131`     |
+| −9000000     | 7777216  | `16777216−9000000 = 7777216` |
+| `−(2∗8)`     | 16777200 | `16777216−(2∗8) = 16777200`  |
 
 **Note: remember that there is a different key for a negative sign than the key for a subtraction sign!**
