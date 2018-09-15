@@ -20,7 +20,7 @@
    * [Bitwise operations](Bitwise-operations)
 * **Variables**
    * [Multi-letter variables](Multi-letter-variables)
-   * Chained store
+   * [Chained store](Chained-store)
    * Lists
    * Strings
    * Degree modifier
