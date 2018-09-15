@@ -5,7 +5,7 @@
    * [Report a bug](Report-a-bug)
 * **Building your first program**
    * [Start](Start)
-   * ICE homescreen
+   * [ICE homescreen](ICE-homescreen)
    * [Icon & description](Icon-and-description)
    * [[TRACE] menu](TRACE-menu)
    * [GRAPH] screen
