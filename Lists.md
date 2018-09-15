@@ -56,4 +56,4 @@ For that list of 1-byte data, you need to use curly brackets with one asterisk b
 
 If you're still confused on how `L1(X)` works, remember that X is the offset, in bytes, from the beginning of the list. So because `L1(X)` accesses 3-byte values, you need to use offsets of multiples of 3, otherwise you'll be reading 3 bytes in between two values.
 
-**Note: each list has a total size limit of 2000 bytes.**
+**Note: each list variable has a total size limit of 2000 bytes.**
