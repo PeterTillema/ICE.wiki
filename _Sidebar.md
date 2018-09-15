@@ -23,7 +23,7 @@
    * [Chained store](Chained-store)
    * [Lists](Lists)
    * [Strings](Strings)
-   * Degree modifier
+   * [Degree modifier](Degree-modifier)
 * **Standard system commands**
    * getKey, getKey(X)
    * rand, randInt(
