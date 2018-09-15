@@ -47,3 +47,13 @@ Now notice that to access 2-byte data from a list, you need to use curly bracket
 | `*{L1+2}`  | Returns 3. |
 | `*{L1+3}`  | Returns 4. |
 | `*{L1+4}`  | Returns 5. |
+
+For that list of 1-byte data, you need to use curly brackets with one asterisk before them, and multiples of 1, starting at 0. The point here is, when storing data in 3-byte, you need to use multiples of 3 starting at 0 to access data with `L1(X)`, `{L1+X}`, or `∗∗∗{L1+X}`. When storing data in 2-byte, you need to use multiples of 2 starting at 0 to access data with `∗∗{L1+X}`. When storing data in 1-byte, you need to use multiples of 1 starting at 0 to access data with `∗{L1+X}`. If in doubt, just use 3-byte values as they will give you the largest range of values (0-16777215), but if you’re an optimizing type of person, use the smallest byte sizes anywhere you can, just remember:
+
+* 3-byte = 0 - 16777215
+* 2-byte = 0 - 65535
+* 1-byte = 0 - 255
+
+If you're still confused on how `L1(X)` works, remember that X is the offset, in bytes, from the beginning of the list. So because `L1(X)` accesses 3-byte values, you need to use offsets of multiples of 3, otherwise you'll be reading 3 bytes in between two values.
+
+**Note: each list has a total size limit of 2000 bytes.**
