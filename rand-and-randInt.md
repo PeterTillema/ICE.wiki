@@ -6,4 +6,4 @@ rand->A
 
 A could now be 64, it could be 7777, who knows? It's random!
 
-`randInt()` works basically the same as rand, except that you specify a range where the random number should be in. So something like `randInt(1,6)` returns a random number in between 1 and 6, like a dice.
+`randInt(` works basically the same as rand, except that you specify a range where the random number should be in. So something like `randInt(1,6)` returns a random number in between 1 and 6, like a dice.
