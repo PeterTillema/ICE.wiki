@@ -15,4 +15,4 @@ If you try to compile a program that includes a decimal point or a fraction, you
 | −9000000     | 7777216  | `16777216 − 9000000 = 7777216`  |
 | `−(2 ∗ 8)`   | 16777200 | `16777216 − (2 ∗ 8) = 16777200` |
 
-**Note: Remember that there is a different key for a negative sign than the key for a subtraction sign!**
+**Note: remember that there is a different key for a negative sign than the key for a subtraction sign!**
