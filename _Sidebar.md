@@ -21,7 +21,7 @@
 * **Variables**
    * [Multi-letter variables](Multi-letter-variables)
    * [Chained store](Chained-store)
-   * Lists
+   * [Lists](Lists)
    * Strings
    * Degree modifier
 * **Standard system commands**
