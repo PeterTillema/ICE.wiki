@@ -3,7 +3,7 @@
 ```
 0→A
 While A<16777000
-rand→A
+    rand→A
 End
 ```
 
