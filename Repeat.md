@@ -3,7 +3,7 @@
 ```
 0→A
 Repeat A>1000
-A+1→A
+    A+1→A
 End
 ClrHome
 Disp A
