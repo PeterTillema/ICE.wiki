@@ -4,7 +4,7 @@ Lists in ICE a very different to lists in TI-BASIC, mainly because of ICE's poin
 CopyData(DESTINATION,SIZE,DATA1,DATA2...) 
 ```
 
-With DESTINATION being a memory address, and SIZE being the size in bytes for each entry, all other arguments are the data that is to be copied into the destination. Using this to store `{1,2,3,4,5}` into L1 would look like this:
+With `DESTINATION` being a memory address, and `SIZE` being the size in bytes for each entry, all other arguments are the data that is to be copied into the destination. Using this to store `{1,2,3,4,5}` into L1 would look like this:
 
 ```
 CopyData(L1,3,1,2,3,4,5
