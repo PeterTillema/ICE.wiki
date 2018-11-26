@@ -34,7 +34,7 @@
    * [prgm](prgm)
    * [Return, ReturnIf](Return-and-ReturnIf)
    * [Goto, Lbl, Call](Goto-and-Lbl-and-Call)
-   * SetBrightness(
+   * [SetBrightness](SetBrightness)
    * startTmr, checkTmr(
    * [i](i)
 * **Program flow control**
