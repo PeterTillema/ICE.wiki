@@ -1,4 +1,4 @@
-If you made it through middle school, you (hopefully) know of the mathematical order of operations, known as `PEMDAS`. This simple string of letters tells us the order in which we do math when we come across an expression with more than one operation in it. ICE properly follows this order. For those who don't remember, the order is:
+If you made it through middle school, you (hopefully) know of the mathematical order of operations, known as "PEMDAS". This simple string of letters tells us the order in which we do math when we come across an expression with more than one operation in it. ICE properly follows this order. For those who don't remember, the order is:
 
 | Operation                           | Explanation                                |
 |-------------------------------------|--------------------------------------------|
