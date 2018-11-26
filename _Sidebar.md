@@ -35,7 +35,7 @@
    * [Return, ReturnIf](Return-and-ReturnIf)
    * [Goto, Lbl, Call](Goto-and-Lbl-and-Call)
    * [SetBrightness](SetBrightness)
-   * startTmr, checkTmr(
+   * [startTmr, checkTmr](startTmr-and-checkTmr)
    * [i](i)
 * **Program flow control**
    * If, Else
