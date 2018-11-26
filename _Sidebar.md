@@ -45,7 +45,7 @@
 * **Pointers**
    * [Pointers](Pointers)
 * **Graphics**
-   * Setup
+   * [Setup](Setup)
    * Color palette
    * Clipping
    * Blitting
