@@ -2,7 +2,7 @@
 
 ```
 Repeat K=9
-getKey→K
+    getKey→K
 End
 ```
 
@@ -10,7 +10,7 @@ That simple code will just wait until the user hits `[ENTER]`. `getKey` has anot
 
 ```
 While getKey(2)
-X+1→X
+    X+1→X
 End
 ```
 
