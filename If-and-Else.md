@@ -4,9 +4,9 @@
 rand→A
 ClrHome
 If A>6400
-Disp "A IS GREATER THAN 6400"
+    Disp "A IS GREATER THAN 6400"
 Else
-Disp "A IS <= 6400"
+    Disp "A IS <= 6400"
 End
 ```
 
