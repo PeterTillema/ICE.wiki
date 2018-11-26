@@ -48,7 +48,6 @@
    * [Setup](Setup)
    * [Color palette](Color-palette)
    * [Clipping](Clipping)
-   * Blitting
 * **Sprites**
    * Creating sprites
    * Loading sprites
