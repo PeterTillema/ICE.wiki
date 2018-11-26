@@ -6,7 +6,7 @@ Repeat K=9
 End
 ```
 
-That simple code will just wait until the user hits `[ENTER]`. `getKey` has another variation, `getKey(X)`. The difference is that `getKey(X)` returns a 1 if the key with the keycode you give it has pressed, 0 if released. It's much faster than getKey and it allows you to directly read the current state of a button, meaning that it's more useful for games where you need to constantly do something as the user holds down a key. Example:
+That simple code will just wait until the user hits `[ENTER]`. `getKey` has another variation, `getKey(X)`. The difference is that `getKey(X)` returns a 1 if the key with the keycode you give it has pressed, 0 if released. It's much faster than `getKey` and it allows you to directly read the current state of a button, meaning that it's more useful for games where you need to constantly do something as the user holds down a key. Example:
 
 ```
 While getKey(2)
