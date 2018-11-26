@@ -27,7 +27,7 @@
 * **Standard system commands**
    * [getKey](getKey)
    * [rand, randInt](rand-and-randInt)
-   * Ans
+   * [Ans](Ans)
    * Asm(
    * AsmComp(
    * Pause
