@@ -33,7 +33,7 @@
    * [Pause](Pause)
    * [prgm](prgm)
    * [Return, ReturnIf](Return-and-ReturnIf)
-   * Goto, Lbl, Call
+   * [Goto, Lbl, Call](Goto,-Lbl-and-Call)
    * SetBrightness(
    * startTmr, checkTmr(
    * i
