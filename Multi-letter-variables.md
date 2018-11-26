@@ -4,7 +4,7 @@ In ICE, you have variables just like any most other programming languages, you c
 
 Variables in ICE work very similarly to TI-BASIC, but they're better and you have more of them.
 Instead of single-letter variables in TI-BASIC such as A or X, ICE lets you have any variable name,
-up to 10 characters, as long as the entire name is made out of CAPITAL letters. Examples:
+up to 20 characters, as long as the entire name is made out of CAPITAL letters. Examples:
 
 `1999→APPLES`
 
