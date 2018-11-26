@@ -49,7 +49,7 @@
    * [Color palette](Color-palette)
    * [Clipping](Clipping)
 * **Sprites**
-   * Creating sprites
+   * [Creating sprites](Creating-sprites)
    * Loading sprites
    * Displaying sprites
 * **Tilemaps**
