@@ -32,7 +32,7 @@
    * [AsmComp(](AsmComp)
    * [Pause](Pause)
    * [prgm](prgm)
-   * Return, ReturnIf
+   * [Return, ReturnIf](Return-and-ReturnIf)
    * Goto, Lbl, Call
    * SetBrightness(
    * startTmr, checkTmr(
