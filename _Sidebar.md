@@ -36,7 +36,7 @@
    * [Goto, Lbl, Call](Goto-and-Lbl-and-Call)
    * SetBrightness(
    * startTmr, checkTmr(
-   * i
+   * [i](i)
 * **Program flow control**
    * If, Else
    * Repeat
