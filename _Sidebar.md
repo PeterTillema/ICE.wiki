@@ -41,7 +41,7 @@
    * [If, Else](If-and-Else)
    * [Repeat](Repeat)
    * [While](While)
-   * For(
+   * [For](For)
 * **Pointers**
    * Pointers
 * **Graphics**
