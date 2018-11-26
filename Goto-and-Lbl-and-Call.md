@@ -5,7 +5,7 @@ ICE also gives you a `Call` token, available from the `[Trace]` menu in the prog
 ```
 rand→A
 If A>1000
-Call SOMETHING
+    Call SOMETHING
 End
 Goto OTHER
 Lbl SOMETHING
