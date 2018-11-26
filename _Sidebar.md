@@ -43,7 +43,7 @@
    * [While](While)
    * [For](For)
 * **Pointers**
-   * Pointers
+   * [Pointers](Pointers)
 * **Graphics**
    * Setup
    * Color palette
