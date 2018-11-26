@@ -7,4 +7,4 @@ If you made it through middle school, you (hopefully) know of the mathematical o
 | **M**ultiplication and **D**ivision | Both at the same time, from left to right. |
 | **A**ddition and **S**ubstraction   | Both at the same time, from left to right. |
 
-This means that if ICE comes across `8+(40−7∗2)`, it will do `7∗2`, then `40−14`, then `8+26`.
+This means that if ICE comes across `8+(40−7∗2)`, it will do `7∗2=14`, then `40−14=26`, then `8+26=34`.
