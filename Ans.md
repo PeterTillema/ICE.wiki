@@ -4,4 +4,4 @@ The TI-OS has a temporary variable called `Ans`, which holds the last answer tha
 Ans→G
 ```
 
-If Ans was something like 13, now the ICE variable holds 13 as well.
+If `Ans` was something like 13, now the ICE variable `G` holds 13 as well.
