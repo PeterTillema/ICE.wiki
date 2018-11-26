@@ -30,7 +30,7 @@
    * [Ans](Ans)
    * [Asm](Asm)
    * [AsmComp(](AsmComp)
-   * Pause
+   * [Pause](Pause)
    * prgm
    * Return, ReturnIf
    * Goto, Lbl, Call
