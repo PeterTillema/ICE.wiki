@@ -29,7 +29,7 @@
    * [rand, randInt](rand-and-randInt)
    * [Ans](Ans)
    * [Asm](Asm)
-   * AsmComp(
+   * [AsmComp(](AsmComp)
    * Pause
    * prgm
    * Return, ReturnIf
