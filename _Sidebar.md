@@ -26,7 +26,7 @@
    * [Degree modifier](Degree-modifier)
 * **Standard system commands**
    * [getKey](getKey)
-   * [rand, randInt(](rand-and-randInt)
+   * [rand, randInt](rand-and-randInt)
    * Ans
    * Asm(
    * AsmComp(
