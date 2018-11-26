@@ -1,0 +1,1 @@
+To use sprites in ICE, you'll need to use a tool to convert from our source images into the ICE format we need. The tool is called `ConvPNG`, and can be downloaded from [here](https://github.com/mateoconlechuga/convpng/releases/latest). Make sure you download the correct version for your computer's operating system.
