@@ -2,4 +2,4 @@ Each color you'll use has it's own index number you use to reference the number,
 
 ![rgb palette](rgbhlpalette.png)
 
-You can find the full image [here](http://dcs.cemetech.net/images/rgbhlpalette.png). You will use the index numbers in every command that asks for a color. You can set your own color pallete by using the `SetPalette(` or `det(4` command. For creating a custom palette, you have to hand this function a pointer to a string with `256*2` bytes (each color is worth 2 bytes). If you wish to reset the palette back to it's default after setting your own, you can use `SetDefaultPalette(` or  `det(3)`.
+You can find the full image [here](http://dcs.cemetech.net/images/rgbhlpalette.png). You will use the index numbers in every command that asks for a color. You can set your own color pallete by using the `SetPalette(` or `det(4` command. For creating a custom palette, you have to hand this function a pointer to a string with `256*2` bytes (each color is worth 2 bytes). If you wish to reset the palette back to its default after setting your own, you can use `SetDefaultPalette(` or  `det(3)`.
