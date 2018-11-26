@@ -31,7 +31,7 @@
    * [Asm](Asm)
    * [AsmComp(](AsmComp)
    * [Pause](Pause)
-   * prgm
+   * [prgm](prgm)
    * Return, ReturnIf
    * Goto, Lbl, Call
    * SetBrightness(
