@@ -2,7 +2,7 @@ ICE gives you the ability to use most of the [C libraries](https://github.com/CE
 
 Before you can use any of the fancy commands that let you draw cookies, you need to setup the graphics canvas for use with `GraphX`. Luckily, that's incredibly easy to do. Near the beginning of you program, before **any** of the graphics functions are used, place a single `det(0)` command. When your program is executing and it hits `det(0`, the LCD is setup for use with the `GraphX` commands, and it clears the screen (sets every pixel to 0xFF  (white by default)).
 
-Because TI-OS uses a different LCD mode, you can't use the `GraphX` functions without having setup the graphics canvar with `det(0` at some point. Before your program ends (or before it runs a TI-BASIC program that does anything graphically) you need to setup the graphics canvas for TI-OS, which is also simple. Just use `det(1)` before your program ends or before you run the graphical TI-BASIC program. If you don't end the GraphX canvas and setup for TI-OS before your program ends, TI-OS will look like this:
+Because TI-OS uses a different LCD mode, you can't use the `GraphX` functions without having setup the graphics canvar with `det(0)` at some point. Before your program ends (or before it runs a TI-BASIC program that does anything graphically) you need to setup the graphics canvas for TI-OS, which is also simple. Just use `det(1)` before your program ends or before you run the graphical TI-BASIC program. If you don't end the GraphX canvas and setup for TI-OS before your program ends, TI-OS will look like this:
 
 ![Half resolution 8bpp](halfres.png)
 
