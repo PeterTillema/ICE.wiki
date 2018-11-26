@@ -39,7 +39,7 @@
    * [i](i)
 * **Program flow control**
    * [If, Else](If-and-Else)
-   * Repeat
+   * [Repeat](Repeat)
    * While
    * For(
 * **Pointers**
