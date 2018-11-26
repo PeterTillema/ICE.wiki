@@ -28,7 +28,7 @@
    * [getKey](getKey)
    * [rand, randInt](rand-and-randInt)
    * [Ans](Ans)
-   * Asm(
+   * [Asm](Asm)
    * AsmComp(
    * Pause
    * prgm
