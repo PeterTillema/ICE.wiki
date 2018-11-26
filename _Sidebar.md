@@ -38,7 +38,7 @@
    * [startTmr, checkTmr](startTmr-and-checkTmr)
    * [i](i)
 * **Program flow control**
-   * If, Else
+   * [If, Else](If-and-Else)
    * Repeat
    * While
    * For(
