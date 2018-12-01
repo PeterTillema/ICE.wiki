@@ -56,7 +56,7 @@
    * [Creating tilemaps](Creating-tilemaps)
    * [Loading tilemaps](Loading-tilemaps)
    * [Displaying tilemaps](Displaying-tilemaps)
-   * Changing tilemaps
+   * [Changing tilemaps](Changing-tilemaps)
 * **Useful routines**
    * Double buffering
    * Listing programs
