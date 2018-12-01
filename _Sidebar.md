@@ -53,7 +53,7 @@
    * [Loading sprites](Loading-sprites)
    * [Displaying sprites](Displaying-sprites)
 * **Tilemaps**
-   * Creating tilemaps
+   * [Creating tilemaps](Creating-tilemaps)
    * Loading tilemaps
    * Displaying tilemaps
    * Changing tilemaps
