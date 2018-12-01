@@ -58,5 +58,5 @@
    * [Displaying tilemaps](Displaying-tilemaps)
    * [Changing tilemaps](Changing-tilemaps)
 * **Useful routines**
-   * Double buffering
+   * [Double buffering](Double-buffering)
    * Listing programs
