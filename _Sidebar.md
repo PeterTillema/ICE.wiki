@@ -50,7 +50,7 @@
    * [Clipping](Clipping)
 * **Sprites**
    * [Creating sprites](Creating-sprites)
-   * Loading sprites
+   * [Loading sprites](Loading-sprites)
    * Displaying sprites
 * **Tilemaps**
    * Creating tilesets
