@@ -51,7 +51,7 @@
 * **Sprites**
    * [Creating sprites](Creating-sprites)
    * [Loading sprites](Loading-sprites)
-   * Displaying sprites
+   * [Displaying sprites](Displaying-sprites)
 * **Tilemaps**
    * Creating tilesets
    * Creating tilemaps
