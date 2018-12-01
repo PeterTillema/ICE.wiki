@@ -59,4 +59,4 @@
    * [Changing tilemaps](Changing-tilemaps)
 * **Useful routines**
    * [Double buffering](Double-buffering)
-   * Listing programs
+   * [Listing programs](Listing-programs)
