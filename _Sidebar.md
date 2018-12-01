@@ -54,7 +54,7 @@
    * [Displaying sprites](Displaying-sprites)
 * **Tilemaps**
    * [Creating tilemaps](Creating-tilemaps)
-   * Loading tilemaps
+   * [Loading tilemaps](Loading-tilemaps)
    * Displaying tilemaps
    * Changing tilemaps
 * **Useful routines**
